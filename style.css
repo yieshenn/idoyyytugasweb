@@ -1,0 +1,154 @@
+/* -------------------------------------- */
+/* SIMPLE SELECTORS (Tag, Class, ID, Group, Universal) */
+/* -------------------------------------- */
+
+/* Universal Selector (*) */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Tag Selector */
+body {
+    background-color: #f7f3e8; /* Warna krem lembut */
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Class Selector */
+.center {
+    text-align: center; 
+    color: #4b3832; 
+}
+
+/* ID Selector */
+#motto {
+    font-style: italic;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #fff; 
+}
+
+/* Group Selector */
+h1, h2, h3, footer p {
+    margin-top: 0;
+    color: #5a3c31;
+}
+
+/* -------------------------------------- */
+/* NAVIGASI & HERO BANNER */
+/* -------------------------------------- */
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    background-color: #4b3832;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+.sticky-nav ul {
+    list-style: none; /* Menghilangkan bullet */
+    margin: 0;
+    padding: 0;
+    display: flex; /* FIX NAVIGASI HORIZONTAL */
+    justify-content: center;
+}
+.sticky-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 20px;
+    display: block;
+}
+
+/* HERO BANNER (Menggunakan gambar lokal) */
+.hero-banner {
+    background: url('img/cheesecake.webp') no-repeat center center/cover;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); 
+}
+
+/* -------------------------------------- */
+/* TATA LETAK PRODUK (FIX SUSUNAN HORIZONTAL) */
+/* -------------------------------------- */
+.product-grid {
+    display: flex; /* FIX TATA LETAK HORIZONTAL */
+    justify-content: space-around;
+    padding: 20px;
+    flex-wrap: wrap; 
+}
+.product-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    margin: 10px;
+    width: 30%; /* Lebar agar muat 3 kartu per baris */
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+.product-card img {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* -------------------------------------- */
+/* COMBINATOR SELECTORS (Descendant, Next Sibling, Child) */
+/* -------------------------------------- */
+
+/* Descendant Combinator (space) */
+.promo p {
+    color: #4b3832;
+    background-color: #e8c7ae; 
+    padding: 15px;
+    text-align: center;
+    font-weight: 500;
+    margin: 30px auto; 
+    width: 80%; 
+    border-radius: 5px;
+}
+
+/* Next Sibling Combinator (+) */
+.promo + p {
+    background-color: #ffd700; 
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #4b3832;
+    margin-bottom: 0;
+}
+
+/* Child Combinator (>) */
+nav > ul > li { 
+    border-right: 1px solid #7b5e57;
+}
+nav > ul > li:last-child {
+    border-right: none;
+}
+.product-card p > strong {
+    color: #9f3640; 
+    font-size: 1.1em;
+    display: block; 
+    margin-top: 5px;
+}
+
+/* -------------------------------------- */
+/* PSEUDO-CLASS SELECTORS (:hover) */
+/* -------------------------------------- */
+.cta-button:hover {
+    background-color: #a85f5e; 
+    transform: scale(1.05); 
+    transition: background-color 0.3s ease;
+}
+nav a:hover {
+    color: #ffd700;
+}
+.product-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
